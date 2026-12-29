@@ -10,7 +10,7 @@
 
 ---
 ## Dashboard Interactif : 
-[![Streamlit App](https://static.streamlit.io/badges/streamlit_badge_black_white.svg)](https://fraudshield-hbu.streamlit.app)
+[![Streamlit App](https://static.streamlit.io/badges/streamlit_badge_black_white.svg)](https://fraudshieldseh.streamlit.app)
 
 
 ## 📋 Présentation du projet
@@ -28,8 +28,8 @@ Données brutes → SQL (EDA + Feature Engineering) → LightGBM (5-fold CV)
 
 | Métrique      | Score        |
 |---------------|-------------|
-| **AUC-ROC**   | ~0.975       |
-| **PR-AUC**    | ~0.720       |
+| **AUC-ROC**   | 0.947        |
+| **PR-AUC**    | 0.762        |
 | **Threshold** | 0.50 (ajustable) |
 | **Features**  | ~430         |
 
